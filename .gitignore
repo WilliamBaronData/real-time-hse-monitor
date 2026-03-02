@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/
+data/processed/
+data/streams/
+exports/
+models/*.pkl
+.ipynb_checkpoints/
+alerts/*.log
